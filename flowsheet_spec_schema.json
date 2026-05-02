@@ -1,0 +1,199 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://bobprompter.local/flowsheet_spec_v0.1.json",
+  "title": "FlowsheetSpec",
+  "description": "JSON Schema for DWSIM flowsheet creation specification v0.1",
+  "type": "object",
+  "required": ["name", "compounds", "thermo_package", "objects", "connections", "solve", "outputs"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Flowsheet name (used for output filename)",
+      "minLength": 1
+    },
+    "compounds": {
+      "type": "array",
+      "description": "List of compound names to add to the flowsheet",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "thermo_package": {
+      "type": "string",
+      "description": "Thermodynamic property package name",
+      "enum": ["Peng-Robinson", "SRK", "PR", "NRTL", "UNIQUAC", "Ideal"]
+    },
+    "objects": {
+      "type": "array",
+      "description": "List of flowsheet objects (streams and unit operations)",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "params"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique object identifier",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "description": "Object type supported by the DWSIM flowsheet builder",
+            "enum": ["MaterialStream", "EnergyStream", "Cooler", "Mixer", "ConversionReactor", "ShortcutColumn"]
+          },
+          "params": {
+            "type": "object",
+            "description": "Object-specific parameters",
+            "properties": {
+              "temperature_K": {
+                "type": "number",
+                "description": "Temperature in Kelvin",
+                "minimum": 0
+              },
+              "pressure_Pa": {
+                "type": "number",
+                "description": "Pressure in Pascal",
+                "minimum": 0
+              },
+              "massflow_kg_s": {
+                "type": "number",
+                "description": "Mass flow rate in kg/s",
+                "minimum": 0
+              },
+              "composition_mole_frac": {
+                "type": "object",
+                "description": "Mole fraction composition (compound name -> fraction)",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "outlet_temperature_K": {
+                "type": "number",
+                "description": "Outlet temperature for Cooler in Kelvin",
+                "minimum": 0
+              },
+              "reaction_set": {
+                "type": "string",
+                "description": "Reaction set name for ConversionReactor"
+              },
+              "reactions": {
+                "type": "array",
+                "description": "Conversion reactions for ConversionReactor",
+                "items": {
+                  "type": "object",
+                  "required": ["name", "stoichiometry", "base_compound", "conversion"],
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "description": "Reaction name"
+                    },
+                    "description": {
+                      "type": "string",
+                      "description": "Optional reaction description"
+                    },
+                    "stoichiometry": {
+                      "type": "object",
+                      "description": "Stoichiometric coefficients by compound; reactants negative, products positive",
+                      "additionalProperties": {
+                        "type": "number"
+                      }
+                    },
+                    "base_compound": {
+                      "type": "string",
+                      "description": "Base compound for conversion"
+                    },
+                    "phase": {
+                      "type": "string",
+                      "description": "Reaction phase",
+                      "enum": ["Vapor", "Liquid", "Overall"],
+                      "default": "Vapor"
+                    },
+                    "conversion": {
+                      "description": "Conversion as fraction (0.10) or DWSIM percent value (10)",
+                      "oneOf": [
+                        {"type": "number", "minimum": 0},
+                        {"type": "string"}
+                      ]
+                    },
+                    "enabled": {
+                      "type": "boolean",
+                      "default": true
+                    },
+                    "rank": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "connections": {
+      "type": "array",
+      "description": "List of connections between objects",
+      "items": {
+        "type": "object",
+        "required": ["from", "from_port", "to", "to_port"],
+        "properties": {
+          "from": {
+            "type": "string",
+            "description": "Source object ID"
+          },
+          "from_port": {
+            "type": "string",
+                "description": "Source port name (logical: in, in1-in6, out, energy, vapor_out, liquid_out, out_vapor, out_liquid, energy_in, energy_out, feed, distillate, top, bottoms, bottom, reboiler_energy, reboiler_duty)",
+                "enum": ["in", "in1", "in2", "in3", "in4", "in5", "in6", "out", "energy", "vapor_out", "liquid_out", "out_vapor", "out_liquid", "energy_in", "energy_out", "feed", "distillate", "top", "bottoms", "bottom", "reboiler_energy", "reboiler_duty"]
+          },
+          "to": {
+            "type": "string",
+            "description": "Destination object ID"
+          },
+          "to_port": {
+            "type": "string",
+                "description": "Destination port name (logical: in, in1-in6, out, energy, vapor_out, liquid_out, out_vapor, out_liquid, energy_in, energy_out, feed, distillate, top, bottoms, bottom, reboiler_energy, reboiler_duty)",
+                "enum": ["in", "in1", "in2", "in3", "in4", "in5", "in6", "out", "energy", "vapor_out", "liquid_out", "out_vapor", "out_liquid", "energy_in", "energy_out", "feed", "distillate", "top", "bottoms", "bottom", "reboiler_energy", "reboiler_duty"]
+          }
+        }
+      }
+    },
+    "solve": {
+      "type": "object",
+      "description": "Solve configuration",
+      "required": ["method"],
+      "properties": {
+        "method": {
+          "type": "string",
+          "description": "Solve method to use",
+          "enum": ["gui_style_request_calculation"]
+        }
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "description": "Output configuration",
+      "required": ["streams", "units"],
+      "properties": {
+        "streams": {
+          "type": "array",
+          "description": "Stream IDs to include in results",
+          "items": {
+            "type": "string"
+          }
+        },
+        "units": {
+          "type": "array",
+          "description": "Unit IDs to include in results",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

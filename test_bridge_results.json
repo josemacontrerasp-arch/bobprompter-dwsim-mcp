@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "case_file": "C:\\Users\\Josem\\OneDrive\\Documentos\\cooler_test.dwxmz",
+    "generated_at": "2026-05-01T21:41:25.016063Z",
+    "solve_method": "flowsheet.RequestCalculation(<DWSIM.Interfaces.ISimulationObject object at 0x0000024F7536B600>, True)",
+    "parameter_changes": [
+      {
+        "unit": "FEED",
+        "param": "temperature_K",
+        "value": 350.0
+      },
+      {
+        "unit": "COOLER",
+        "param": "outlet_temperature_K",
+        "value": 300.0
+      }
+    ]
+  },
+  "objects": {
+    "FEED": "DWSIM.Thermodynamics.Streams.MaterialStream",
+    "COOLER": "DWSIM.UnitOperations.UnitOperations.Cooler",
+    "OUTLET": "DWSIM.Thermodynamics.Streams.MaterialStream",
+    "QCOOLER": "DWSIM.UnitOperations.Streams.EnergyStream"
+  },
+  "streams": {
+    "FEED": {
+      "temperature_K": 350.0,
+      "pressure_Pa": 101325.0,
+      "massflow_kg_s": 1.0,
+      "molarflow_mol_s": null
+    },
+    "OUTLET": {
+      "temperature_K": 300.0,
+      "pressure_Pa": 101325.0,
+      "massflow_kg_s": 1.0,
+      "molarflow_mol_s": null
+    }
+  },
+  "units": {
+    "COOLER": {
+      "unit": "COOLER",
+      "type": "DWSIM.UnitOperations.UnitOperations.Cooler",
+      "duty_W": -3.0008077106076665
+    },
+    "QCOOLER": {
+      "unit": "QCOOLER",
+      "type": "DWSIM.UnitOperations.Streams.EnergyStream",
+      "duty_W": -3.0008077106076665
+    }
+  },
+  "warnings": [],
+  "errors": []
+}

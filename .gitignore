@@ -1,0 +1,53 @@
+# What this file does:
+# `.gitignore` keeps generated files, secrets, dependencies, and local machine
+# noise out of Git. IBM Bob checkpoints also respect `.gitignore` patterns.
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+.venv_wxo/
+venv/
+
+# Build and test output
+dist/
+build/
+out/
+target/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+
+# Logs and temp files
+*.log
+!bob_sessions/**/*.log
+*.pid
+*.tmp
+*.bak
+*.cache
+tmp/
+temp/
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.git/
+.gitrepo/
+
+# Generated DWSIM cases produced by dwsim_flowsheet_builder
+generated/

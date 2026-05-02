@@ -1,0 +1,18 @@
+spec_version: v1
+kind: mcp
+name: dwsim
+description: Localhost test config for DWSIM MCP tools, including template sweeps and FlowsheetSpec creation.
+transport: streamable_http
+url: http://127.0.0.1:8765/mcp
+tools:
+  - "*"
+connections: []
+
+# Localhost configuration for testing the DWSIM MCP HTTP server locally.
+# This file is for local development and testing only.
+# Cloud watsonx Orchestrate cannot reach 127.0.0.1 on your machine.
+#
+# For cloud deployment, use dwsim_remote_mcp.yaml with a public HTTPS URL
+# from a tunnel service (ngrok, Cloudflare Tunnel, etc.)
+
+# Made with Bob

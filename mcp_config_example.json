@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "dwsim": {
+      "command": "C:\\Users\\Josem\\OneDrive\\Escritorio\\BOBPROMPTER\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\Josem\\OneDrive\\Escritorio\\BOBPROMPTER\\dwsim_mcp_server.py"
+      ],
+      "cwd": "C:\\Users\\Josem\\OneDrive\\Escritorio\\BOBPROMPTER",
+      "env": {
+        "PYTHONPATH": "C:\\Users\\Josem\\OneDrive\\Escritorio\\BOBPROMPTER"
+      },
+      "description": "Bob-native DWSIM process simulation MCP server for validating and creating real flowsheets"
+    }
+  }
+}

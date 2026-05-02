@@ -1,0 +1,59 @@
+# What this file does:
+# `.bobignore` controls which workspace files IBM Bob should avoid reading or modifying.
+# IBM documents it as using the same syntax as `.gitignore`.
+#
+# Keep this file in the workspace root. Restart Bob Shell if changes do not take
+# effect immediately.
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.kdb
+*.sth
+config/credentials.json
+
+# Dependency and package-manager output
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+
+# Build, test, and coverage output
+dist/
+build/
+out/
+target/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+tmp/
+temp/
+
+# Version-control internals and large local metadata
+.git/
+.svn/
+.hg/
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

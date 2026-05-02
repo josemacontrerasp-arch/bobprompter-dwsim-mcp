@@ -1,0 +1,182 @@
+
+================================================================================
+ERROR LOGGED: 2026-05-02T12:39:32.993Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T12:40:17.147Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T12:52:38.985Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:07:31.846Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:11:16.413Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:11:54.297Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:30:16.259Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:35:23.449Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T13:42:37.172Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at qlr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:10291)
+    at async txe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3502:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T14:29:33.641Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at $lr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:10291)
+    at async zwe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T14:39:29.445Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at $lr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:10291)
+    at async zwe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T14:47:10.150Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at $lr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:10291)
+    at async zwe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:17293
+================================================================================
+
+
+================================================================================
+ERROR LOGGED: 2026-05-02T15:50:23.635Z
+================================================================================
+Error Name: Error
+Error Message: Connection failed for 'dwsim': spawn EPERM
+
+Stack Trace:
+Error: Connection failed for 'dwsim': spawn EPERM
+    at $lr (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:10291)
+    at async zwe.connect (file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:13137)
+    at async file:///C:/Users/Josem/AppData/Roaming/npm/node_modules/bobshell/bundle/bob.js:3480:17293
+================================================================================
+

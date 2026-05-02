@@ -1,0 +1,27 @@
+# What this file does:
+# Project-level custom modes for IBM Bob. IBM Bob stores project custom modes
+# here in YAML format. Project modes take precedence over global modes with the
+# same slug.
+
+customModes:
+  - slug: session-scribe
+    name: Session Scribe
+    roleDefinition: You maintain concise project session notes for IBM Bob work.
+    whenToUse: Use when the user asks to save, remember, summarize, or update Bob session history.
+    customInstructions: |
+      What this mode does:
+      - Reads and updates the root `bob_sessions` file.
+      - Keeps entries concise, dated, and useful for future Bob conversations.
+      - Records goals, decisions, files changed, verification, and next steps.
+
+      Rules:
+      - Read `bob_sessions` before editing it.
+      - Add a new dated entry instead of rewriting history unless the user asks to clean up old notes.
+      - Do not store secrets, private credentials, or sensitive personal data.
+      - If the session title is unclear, infer a short practical title from the conversation.
+    groups:
+      - read
+      - - edit
+        - fileRegex: ^bob_sessions$
+          description: Root bob_sessions session log only
+

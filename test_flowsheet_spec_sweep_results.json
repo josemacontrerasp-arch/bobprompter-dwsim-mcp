@@ -1,0 +1,11 @@
+{
+  "sweep_success": true,
+  "case_count": 2,
+  "best_case_file": "C:\\Users\\Josem\\OneDrive\\Escritorio\\BOBPROMPTER\\generated\\phase4_propane_cooler_sweep_COOLER_outlet_temperature_K_1_280.0.dwxmz",
+  "report_success": true,
+  "errors": [],
+  "warnings": [
+    "Property package added as 'Peng-Robinson (PR)' (mapped from 'Peng-Robinson')",
+    "Property package added as 'Peng-Robinson (PR)' (mapped from 'Peng-Robinson')"
+  ]
+}

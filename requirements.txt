@@ -1,0 +1,19 @@
+# DWSIM MCP Server Requirements
+# Phase 2 - Python dependencies for DWSIM automation and MCP server
+
+# Python.NET for DWSIM automation (Phase 1 proven)
+pythonnet>=3.0.0
+
+# Windows COM support for DWSIM
+pywin32>=306
+
+# MCP Python SDK for creating MCP servers
+mcp>=1.0.0
+
+# Phase 3.9A - Local demo server dependencies
+flask>=2.3.0
+flask-cors>=4.0.0
+requests>=2.31.0
+
+# Optional: For better type hints and development
+typing-extensions>=4.0.0

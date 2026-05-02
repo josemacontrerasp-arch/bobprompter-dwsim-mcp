@@ -1,0 +1,7 @@
+# What this file does:
+# `.gitattributes` stores Git path attributes. IBM Bob checkpoint docs say Bob
+# reads Git LFS patterns from this file so large LFS-managed assets can be
+# excluded from checkpoint snapshots.
+#
+# Add project-specific text normalization or Git LFS patterns here when needed.
+

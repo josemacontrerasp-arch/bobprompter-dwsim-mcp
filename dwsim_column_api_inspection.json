@@ -1,0 +1,4424 @@
+{
+  "dwsim_path": "C:\\Users\\Josem\\AppData\\Local\\DWSIM",
+  "assemblies_loaded": [
+    "DWSIM.Thermodynamics.dll",
+    "DWSIM.UnitOperations.dll",
+    "DWSIM.SharedClasses.dll",
+    "DWSIM.Interfaces.dll"
+  ],
+  "column_classes": {
+    "ShortcutColumn": {
+      "full_name": "DWSIM.UnitOperations.UnitOperations.ShortcutColumn",
+      "exists": true,
+      "constructors": [
+        "Void .ctor()\r\nVoid .ctor(System.String, System.String)"
+      ],
+      "properties": [
+        {
+          "name": "AdjustVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Annotation",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedAdjustId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedUtilities",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Calculated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CanUsePreviousResults",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ClassId",
+          "type": "str"
+        },
+        {
+          "name": "ComponentDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ComponentName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CreateChartAction",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugText",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Dimensions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DynamicsOnly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EnergyFlow",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EquipmentTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ErrorMessage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedDiameter",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedHeight",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverConfigData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverID",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraProperties",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesDescriptions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesUnitTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "FlowSheet",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GHGEmissionData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GraphicObject",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "HasPropertiesForDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitializationAction1",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction2",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction3",
+          "type": "NoneType"
+        },
+        {
+          "name": "IsAdjustAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsDirty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsFunctional",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSink",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSource",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastSolutionInputSnapshot",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastUpdated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MobileCompatible",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Name",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ObjectClass",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Phases",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PreferredFlashAlgorithmTag",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAssembly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAuthor",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductContactInfo",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductPage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductVersion",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PropertyPackage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SelectedEquipmentType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "StageHeight",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "TransferAdditionalSolidDataAction",
+          "type": "NoneType"
+        },
+        {
+          "name": "UserDefinedChartNames",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Visible",
+          "type": "PropertyObject"
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AddExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AppendDebugLine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Calculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CheckDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Clone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneJSON",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneXML",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CondenserType",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "ConnectEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CopyDataToClipboard",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDynamicProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateNew",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DeCalculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Dispose",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Equals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "FT",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Finalize",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetAsObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetBytesFromResource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModelNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugWriter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDefaultProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicContents",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicPropertyUnitType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicResidenceTime",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicVolume",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEditingForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyConsumption",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetHashCode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmap",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmapBytes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetMassBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPowerGeneratedOrConsumed",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectWidth",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnits2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "LoadData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "MemberwiseClone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ObjectCopy",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Overloads",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "PerformPostCalcValidation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ReferenceEquals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RunDynamicModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SaveData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetCanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Solve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ToString",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "TransferAdditionalSolidData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Unsolve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Validate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EquipmentTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_FlowSheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_HasPropertiesForDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsDirty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsFunctional",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSink",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MobileCompatible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Phases",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAssembly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAuthor",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductContactInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductPage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_StageHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Visible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "rminfunc",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_StageHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Visible",
+          "type": "MethodBinding"
+        }
+      ],
+      "ports": [
+        {
+          "name": "DetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetConnectionPortsInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetConnectionPortsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetStructuredReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsRestoreStateAfterError",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsRestoreStateAfterError",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        }
+      ],
+      "specifications": [
+        {
+          "name": "AttachedSpecId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CheckSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DynamicsSpec",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetCalculationModes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsSpecAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "OverrideCalculationRoutine",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SetCalculationMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SpecVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SpecVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SpecVarType",
+          "type": "MethodBinding"
+        }
+      ]
+    },
+    "DistillationColumn": {
+      "full_name": "DWSIM.UnitOperations.UnitOperations.DistillationColumn",
+      "exists": true,
+      "constructors": [
+        "Void .ctor()\r\nVoid .ctor(System.String, System.String, DWSIM.Interfaces.IFlowsheet)"
+      ],
+      "properties": [
+        {
+          "name": "AdjustVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Annotation",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedAdjustId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedUtilities",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AutoUpdateInitialEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Calculated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CanUsePreviousResults",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ClassId",
+          "type": "str"
+        },
+        {
+          "name": "ColumnPressureDrop",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ColumnPropertiesProfile",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ColumnType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ComponentDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ComponentName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserDeltaP",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserDuty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CreateChartAction",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugText",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Dimensions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DistillateFlowRate",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DynamicsOnly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EnergyFlow",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EnergyStreams",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EquipmentTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ErrorMessage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedDiameter",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedHeight",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalColumnSolvers",
+          "type": "Dictionary[String,IExternalColumnSolver]"
+        },
+        {
+          "name": "ExternalInitialEstimatesProviders",
+          "type": "Dictionary[String,IExternalColumnInitialEstimatesProvider]"
+        },
+        {
+          "name": "ExternalLoopTolerance",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverConfigData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverID",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraProperties",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesDescriptions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesUnitTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "FlowSheet",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GHGEmissionData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GraphicObject",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "HasPropertiesForDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitialEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitialEstimatesProvider",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitializationAction1",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction2",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction3",
+          "type": "NoneType"
+        },
+        {
+          "name": "InternalLoopTolerance",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsAdjustAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsDirty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsFunctional",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSink",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSource",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "JacobianMatrix",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastSolutionInputSnapshot",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastUpdated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MaterialStreams",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MaxIterations",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MobileCompatible",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Name",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "NumberOfStages",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ObjectClass",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Phases",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PreferredFlashAlgorithmTag",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAssembly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAuthor",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductContactInfo",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductPage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductVersion",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PropertyPackage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ReboiledAbsorber",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ReboilerDuty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "RefluxRatio",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "RefluxedAbsorber",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SelectedEquipmentType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Solver",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SolverScheme",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SolvingMethodName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Stages",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "TotalCondenserSubcoolingDeltaT",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "TransferAdditionalSolidDataAction",
+          "type": "NoneType"
+        },
+        {
+          "name": "TraySpacing",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseBroydenAcceleration",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseCompositionEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseLiquidFlowEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseTemperatureEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseVaporFlowEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UserDefinedChartNames",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "VaporFlowRate",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "VaporFlowRateUnit",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Visible",
+          "type": "PropertyObject"
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AddExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AddStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AppendDebugLine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Calculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CheckConnPos",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CheckDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Clone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneJSON",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneXML",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ColType",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "ConnectBottoms",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectCondenserDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectDistillate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeed",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectReboilerDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectVaporProduct",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CopyDataToClipboard",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDynamicProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateNew",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DeCalculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Dispose",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Equals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "FT",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Finalize",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetAsObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetBytesFromResource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModelNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugWriter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDefaultProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicContents",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicPropertyUnitType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicResidenceTime",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicVolume",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEditingForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyConsumption",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetHashCode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmap",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmapBytes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetLastSolution",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetMassBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPowerGeneratedOrConsumed",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectWidth",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnits2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetSolverInputData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetSolverInputData_New",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetStreamFeedStageIndex",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "LoadData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "MemberwiseClone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ObjectCopy",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Overloads",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "PerformPostCalcValidation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RebuildEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ReferenceEquals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ResetInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RunDynamicModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SaveData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetCanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetColumnSolver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialLiquidMolarFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialMolarCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialVaporMolarFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetNumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetStreamFeedStage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetTopPressure",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Solve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SolvingScheme",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "StageIndex",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StreamExists",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "TestConvergence",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ToString",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "TransferAdditionalSolidData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Unsolve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Validate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "condtype",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "get_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AutoUpdateInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnPressureDrop",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnPropertiesProfile",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserDeltaP",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DistillateFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EnergyStreams",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EquipmentTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_FlowSheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_HasPropertiesForDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InitialEstimatesProvider",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsDirty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsFunctional",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSink",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_JacobianMatrix",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MaterialStreams",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MaxIterations",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MobileCompatible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_NumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Phases",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAssembly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAuthor",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductContactInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductPage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ReboiledAbsorber",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ReboilerDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_RefluxRatio",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_RefluxedAbsorber",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Solver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SolverScheme",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SolvingMethodName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Stages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_TotalCondenserSubcoolingDeltaT",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_TraySpacing",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseBroydenAcceleration",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseLiquidFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseVaporFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_VaporFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_VaporFlowRateUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Visible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AutoUpdateInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnPressureDrop",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnPropertiesProfile",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserDeltaP",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DistillateFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InitialEstimatesProvider",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_JacobianMatrix",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_MaxIterations",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_NumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ReboiledAbsorber",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ReboilerDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_RefluxRatio",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_RefluxedAbsorber",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Solver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SolverScheme",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SolvingMethodName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_TotalCondenserSubcoolingDeltaT",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_TraySpacing",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseBroydenAcceleration",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseLiquidFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseVaporFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_VaporFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_VaporFlowRateUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Visible",
+          "type": "MethodBinding"
+        }
+      ],
+      "ports": [
+        {
+          "name": "ColumnSolverConvergenceReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CreateSolverConvergengeReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetConnectionPortsInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetConnectionPortsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetStructuredReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsRestoreStateAfterError",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_ColumnSolverConvergenceReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CreateSolverConvergengeReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsRestoreStateAfterError",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnSolverConvergenceReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CreateSolverConvergengeReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        }
+      ],
+      "specifications": [
+        {
+          "name": "AttachedSpecId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CheckSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DynamicsSpec",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetCalculationModes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsSpecAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "OverrideCalculationRoutine",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SetCalculationMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetCondenserSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetReboilerSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SpecVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Specs",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SpecVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Specs",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SpecVarType",
+          "type": "MethodBinding"
+        }
+      ]
+    },
+    "AbsorptionColumn": {
+      "full_name": "DWSIM.UnitOperations.UnitOperations.AbsorptionColumn",
+      "exists": true,
+      "constructors": [
+        "Void .ctor()\r\nVoid .ctor(System.String, System.String, DWSIM.Interfaces.IFlowsheet)"
+      ],
+      "properties": [
+        {
+          "name": "AdjustVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Annotation",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedAdjustId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AttachedUtilities",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "AutoUpdateInitialEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Calculated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CanUsePreviousResults",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ClassId",
+          "type": "str"
+        },
+        {
+          "name": "ColumnPressureDrop",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ColumnPropertiesProfile",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ColumnType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ComponentDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ComponentName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserDeltaP",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserDuty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CondenserType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CreateChartAction",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DebugText",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Dimensions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DistillateFlowRate",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DynamicsOnly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EnergyFlow",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EnergyStreams",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EquipmentTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ErrorMessage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedDiameter",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "EstimatedHeight",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalColumnSolvers",
+          "type": "Dictionary[String,IExternalColumnSolver]"
+        },
+        {
+          "name": "ExternalInitialEstimatesProviders",
+          "type": "Dictionary[String,IExternalColumnInitialEstimatesProvider]"
+        },
+        {
+          "name": "ExternalLoopTolerance",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverConfigData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExternalSolverID",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraProperties",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesDescriptions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ExtraPropertiesUnitTypes",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "FlowSheet",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GHGEmissionData",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GraphicObject",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "HasPropertiesForDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitialEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitialEstimatesProvider",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "InitializationAction1",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction2",
+          "type": "NoneType"
+        },
+        {
+          "name": "InitializationAction3",
+          "type": "NoneType"
+        },
+        {
+          "name": "InternalLoopTolerance",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsAdjustAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsDirty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsFunctional",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSink",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "IsSource",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "JacobianMatrix",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastSolutionInputSnapshot",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "LastUpdated",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MaterialStreams",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MaxIterations",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "MobileCompatible",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Name",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "NumberOfStages",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ObjectClass",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "OperationMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Phases",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PreferredFlashAlgorithmTag",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAssembly",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductAuthor",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductContactInfo",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductDescription",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductPage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ProductVersion",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "PropertyPackage",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "ReboilerDuty",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "RefluxRatio",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SelectedEquipmentType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Solver",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SolverScheme",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SolvingMethodName",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Stages",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "TransferAdditionalSolidDataAction",
+          "type": "NoneType"
+        },
+        {
+          "name": "TraySpacing",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseBroydenAcceleration",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseCompositionEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseLiquidFlowEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseTemperatureEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UseVaporFlowEstimates",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "UserDefinedChartNames",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "VaporFlowRate",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "VaporFlowRateUnit",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Visible",
+          "type": "PropertyObject"
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AddExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AddStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "AppendDebugLine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Calculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CheckConnPos",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CheckDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ClearPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Clone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneJSON",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloneXML",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CloseEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ColType",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "ConnectBottoms",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeed",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectFeedMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductEnergyStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectProductMaterialStream",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ConnectTopProduct",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CopyDataToClipboard",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateDynamicProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "CreateNew",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DeCalculate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DisplayExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Dispose",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Equals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "FT",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Finalize",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetAsObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetBytesFromResource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetChartModelNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugWriter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDefaultProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDisplayName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicContents",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicPropertyUnitType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicResidenceTime",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDynamicVolume",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEditingForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetEnergyConsumption",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetHashCode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmap",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetIconBitmapBytes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetLastSolution",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetMassBalanceResidual",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPowerGeneratedOrConsumed",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPreferredGraphicObjectWidth",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetProperties2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyUnits2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetSolverInputData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetSolverInputData_New",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetStreamFeedStageIndex",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "LoadData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "MemberwiseClone",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ObjectCopy",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "OpMode",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "Overloads",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "PerformPostCalcValidation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RebuildEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ReferenceEquals",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RemoveExtraProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ResetInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "RunDynamicModel",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SaveData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetCanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetColumnSolver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDirtyStatus",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetDynamicProperty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetExtraPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetFlowsheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialLiquidMolarFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialMolarCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetInitialVaporMolarFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetNumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyPackageInstance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetPropertyValue2",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetStreamFeedStage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SetTopPressure",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Solve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SolvingScheme",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "StageIndex",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StreamExists",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "TestConvergence",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "ToString",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "TransferAdditionalSolidData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Unsolve",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDimensionsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateDynamicsEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "UpdateExtraPropertiesEditForm",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "Validate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "condtype",
+          "type": "CLRMetatype"
+        },
+        {
+          "name": "get_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_AutoUpdateInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CanUsePreviousResults",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnPressureDrop",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnPropertiesProfile",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ColumnType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserDeltaP",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CondenserType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DistillateFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EnergyStreams",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EquipmentTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_FlowSheet",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_HasPropertiesForDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InitialEstimatesProvider",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_InternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsDirty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsFunctional",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSink",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSource",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_JacobianMatrix",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MaterialStreams",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MaxIterations",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_MobileCompatible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_NumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_OperationMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Phases",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAssembly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductAuthor",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductContactInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductPage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ProductVersion",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_ReboilerDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_RefluxRatio",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Solver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SolverScheme",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SolvingMethodName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Stages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_TraySpacing",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseBroydenAcceleration",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseLiquidFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UseVaporFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_VaporFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_VaporFlowRateUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Visible",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AdjustVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Annotation",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedAdjustId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedUtilities",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AutoUpdateInitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Calculated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnPressureDrop",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnPropertiesProfile",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentDescription",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ComponentName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserDeltaP",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CondenserType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CreateChartAction",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DebugText",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Dimensions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DistillateFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsOnly",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EnergyFlow",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ErrorMessage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedDiameter",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_EstimatedHeight",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverConfigData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExternalSolverID",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraProperties",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesDescriptions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ExtraPropertiesUnitTypes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GHGEmissionData",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_GraphicObject",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InitialEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InitialEstimatesProvider",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_InternalLoopTolerance",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsAdjustAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_JacobianMatrix",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastSolutionInputSnapshot",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_LastUpdated",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_MaxIterations",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Name",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_NumberOfStages",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ObjectClass",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_OperationMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PreferredFlashAlgorithmTag",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_PropertyPackage",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ReboilerDuty",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_RefluxRatio",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SelectedEquipmentType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Solver",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SolverScheme",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SolvingMethodName",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_TraySpacing",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseBroydenAcceleration",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseCompositionEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseLiquidFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseTemperatureEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UseVaporFlowEstimates",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_UserDefinedChartNames",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_VaporFlowRate",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_VaporFlowRateUnit",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_Visible",
+          "type": "MethodBinding"
+        }
+      ],
+      "ports": [
+        {
+          "name": "ColumnSolverConvergenceReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CreateSolverConvergengeReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "DetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetConnectionPortsInfo",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetConnectionPortsList",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "GetStructuredReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "StoreDetailedDebugReport",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsDynamicMode",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsParticleSizeDistributions",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SupportsRestoreStateAfterError",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_ColumnSolverConvergenceReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_CreateSolverConvergengeReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsDynamicMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsParticleSizeDistributions",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SupportsRestoreStateAfterError",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_ColumnSolverConvergenceReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_CreateSolverConvergengeReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DetailedDebugReport",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_StoreDetailedDebugReport",
+          "type": "MethodBinding"
+        }
+      ],
+      "specifications": [
+        {
+          "name": "AttachedSpecId",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "CheckSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "DynamicsSpec",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "GetCalculationModes",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "IsSpecAttached",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "OverrideCalculationRoutine",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "SetCalculationMode",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "SpecVarType",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "Specs",
+          "type": "PropertyObject"
+        },
+        {
+          "name": "get_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_SpecVarType",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "get_Specs",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_AttachedSpecId",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_DynamicsSpec",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_IsSpecAttached",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_OverrideCalculationRoutine",
+          "type": "MethodBinding"
+        },
+        {
+          "name": "set_SpecVarType",
+          "type": "MethodBinding"
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "base_patterns": {
+    "common_properties": [
+      "IsSpecAttached",
+      "Name"
+    ],
+    "common_methods": [],
+    "port_patterns": []
+  },
+  "recommendations": [
+    "Available column classes: ShortcutColumn, DistillationColumn, AbsorptionColumn",
+    "Recommend implementing ShortcutColumn first (simpler)",
+    "ShortcutColumn ports: DetailedDebugReport, GetConnectionPortsInfo, GetConnectionPortsList, GetDebugReport, GetReport",
+    "DistillationColumn ports: ColumnSolverConvergenceReport, CreateSolverConvergengeReport, DetailedDebugReport, GetConnectionPortsInfo, GetConnectionPortsList",
+    "AbsorptionColumn ports: ColumnSolverConvergenceReport, CreateSolverConvergengeReport, DetailedDebugReport, GetConnectionPortsInfo, GetConnectionPortsList"
+  ]
+}

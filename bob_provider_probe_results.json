@@ -1,0 +1,28 @@
+{
+  "providers_tested": [
+    "bob_cli",
+    "bob_api",
+    "vscode_extension"
+  ],
+  "working_provider": "bob_cli",
+  "provider_metadata": {
+    "bob_cli": {
+      "command": "bob",
+      "version_output": "1.0.1\n",
+      "test_call_proof": {
+        "command": [
+          "bob",
+          "ask",
+          "What is 2+2?"
+        ],
+        "response_preview": "<thinking>\nThe user is asking a simple arithmetic question \"What is 2+2?\". This is a straightforward question that can be answered directly without needing any tools or additional information. According to my instructions, when a task is a question that can be answered without additional information and without assumptions, I must DIRECTLY use the attempt_completion tool.\n\nThe answer is simply 4.\n</thinking>\n\n[using tool attempt_completion: Successfully completed | Cost: 0.03]\n---output---\n\n4\n\n-",
+        "success": true
+      }
+    }
+  },
+  "test_call_proof": null,
+  "errors": [
+    "No Bob API credentials found in environment",
+    "VSCode extension not callable from Python"
+  ]
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DWSIM Local Agent Workbench</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="workbench-header">
+        <div class="header-title">
+            <h1>DWSIM Local Agent Workbench</h1>
+            <span class="version">Phase 3.9C</span>
+        </div>
+        <div class="header-status">
+            <div class="status-item">
+                <span class="status-label">Backend:</span>
+                <span id="backend-status" class="status-badge status-unknown">Checking...</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">Bob Provider:</span>
+                <span id="bob-status" class="status-badge status-unknown">Checking...</span>
+            </div>
+            <div class="status-item" id="run-status-container" style="display: none;">
+                <span class="status-label">Run:</span>
+                <span id="run-status" class="status-badge">Idle</span>
+                <span id="elapsed-time" class="elapsed-time"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="workbench-main">
+        <!-- Left Panel: Prompt and Controls -->
+        <section class="panel panel-left">
+            <div class="panel-header">
+                <h2>Process Request</h2>
+            </div>
+            <div class="panel-content">
+                <div class="form-group">
+                    <label for="mode-select">Agent Mode</label>
+                    <select id="mode-select" class="input-field">
+                        <option value="mixed" selected>Mixed Roles (Pick per agent)</option>
+                        <option value="bob_live">Bob Live Orchestrator (All Bob)</option>
+                        <option value="deterministic">Fixed Regression Harness (MCP, No Bob)</option>
+                    </select>
+                    <div class="mode-description" id="mode-description">
+                        <strong>Mixed Roles:</strong> Pick per agent whether to use real Bob, deterministic Python, or skip the role. Builder always runs through MCP. Designer is required.
+                    </div>
+                </div>
+
+                <div class="form-group" id="role-picker-group">
+                    <label>Per-Agent Roles</label>
+                    <div class="agent-grid" id="agent-grid">
+                        <div class="agent-row" data-role="orchestrator">
+                            <span class="agent-name">Orchestrator</span>
+                            <select class="input-field role-select" data-role="orchestrator">
+                                <option value="bob">Bob</option>
+                                <option value="deterministic">Deterministic</option>
+                                <option value="skip" selected>Skip</option>
+                            </select>
+                        </div>
+                        <div class="agent-row" data-role="designer">
+                            <span class="agent-name">Designer <span class="agent-required">required</span></span>
+                            <select class="input-field role-select" data-role="designer">
+                                <option value="bob" selected>Bob</option>
+                                <option value="deterministic">Deterministic</option>
+                            </select>
+                        </div>
+                        <div class="agent-row" data-role="validator">
+                            <span class="agent-name">Validator</span>
+                            <select class="input-field role-select" data-role="validator">
+                                <option value="bob">Bob</option>
+                                <option value="deterministic" selected>Deterministic</option>
+                                <option value="skip">Skip</option>
+                            </select>
+                        </div>
+                        <div class="agent-row" data-role="builder_planner">
+                            <span class="agent-name">Builder Planner</span>
+                            <select class="input-field role-select" data-role="builder_planner">
+                                <option value="bob">Bob</option>
+                                <option value="skip" selected>Skip</option>
+                            </select>
+                        </div>
+                        <div class="agent-row" data-role="builder">
+                            <span class="agent-name">Builder <span class="agent-locked">always MCP</span></span>
+                            <select class="input-field role-select" data-role="builder" disabled>
+                                <option value="deterministic" selected>Deterministic (MCP)</option>
+                            </select>
+                        </div>
+                        <div class="agent-row" data-role="reporter">
+                            <span class="agent-name">Reporter</span>
+                            <select class="input-field role-select" data-role="reporter">
+                                <option value="bob" selected>Bob</option>
+                                <option value="deterministic">Deterministic</option>
+                                <option value="skip">Skip</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group form-group-inline" id="bob-budget-group">
+                    <div class="inline-field">
+                        <label for="bob-timeout">Bob timeout (s)</label>
+                        <input type="number" id="bob-timeout" class="input-field" value="600" min="60" max="1800" step="30">
+                    </div>
+                    <div class="inline-field">
+                        <label for="bob-max-coins">Max coins</label>
+                        <input type="number" id="bob-max-coins" class="input-field" value="3" min="1" max="20">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="prompt-input">Natural Language Prompt</label>
+                    <textarea 
+                        id="prompt-input" 
+                        class="input-field prompt-textarea"
+                        rows="8"
+                        placeholder="Describe your process simulation request..."
+                    >Build H2 and CO2 feeds, mix them, cool the mixed stream to 300 K, then send it to a conversion reactor that converts CO2 and H2 to methanol and water. Use Peng-Robinson, 0.5 kg/s H2, 0.5 kg/s CO2, 350 K, 1 atm, and 10% CO2 conversion. Report the created case file, outlet conditions, and duties.</textarea>
+                    <div class="prompt-picks" id="prompt-picks">
+                        <button type="button" class="prompt-pick active" data-prompt-key="h2_co2">H2/CO2 Mixer Cooler Reactor</button>
+                        <button type="button" class="prompt-pick" data-prompt-key="distillation">Shortcut Distillation Column</button>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="run-button" class="btn btn-primary" disabled>
+                        <span class="btn-icon">&gt;</span>
+                        Run Simulation
+                    </button>
+                    <button id="reset-button" class="btn btn-secondary">
+                        <span class="btn-icon">R</span>
+                        Reset
+                    </button>
+                </div>
+
+                <div class="info-box">
+                    <div class="info-title">Current Demo Capability</div>
+                    <ul class="sample-list">
+                        <li><strong>Bob Live Mode:</strong> Real Bob CLI calls for orchestrator, designer, validator, builder planner, and reporter roles; DWSIM actions go through MCP</li>
+                        <li><strong>Fixed Regression Harness:</strong> Two sample flowsheets create real DWSIM cases through MCP without Bob prompt inference</li>
+                        <li><strong>Shortcut Column:</strong> Creates and connects a real DWSIM ShortcutColumn case file; solved separation still waits on safe column parameter setters</li>
+                        <li><strong>Open Case:</strong> Each successful run can launch its generated .dwxmz file in DWSIM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Center Panel: Workflow Diagram and Timeline -->
+        <section class="panel panel-center">
+            <div class="panel-header">
+                <h2>Workflow Visualization</h2>
+            </div>
+            <div class="panel-content">
+                <!-- Workflow Diagram -->
+                <div class="diagram-container">
+                    <h3 class="section-title">Workflow Diagram</h3>
+                    <div id="workflow-diagram" class="workflow-diagram">
+                        <div class="diagram-placeholder">
+                            Run a simulation to see the process diagram
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agent Timeline -->
+                <div class="timeline-container">
+                    <h3 class="section-title">Agent Timeline</h3>
+                    <div id="agent-timeline" class="agent-timeline">
+                        <div class="timeline-placeholder">
+                            Agent events will appear here during execution
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel: Results -->
+        <section class="panel panel-right">
+            <div class="panel-header">
+                <h2>Simulation Results</h2>
+            </div>
+            <div class="panel-content">
+                <div id="results-container" class="results-container">
+                    <div class="results-placeholder">
+                        No results yet. Run a simulation to see output.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
